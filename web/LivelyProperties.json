@@ -1,0 +1,12 @@
+{
+  "strength":{"type":"slider","text":"雷电强度","value":85,"min":0,"max":120,"step":5},
+  "tempo":{"type":"slider","text":"电流速度","value":100,"min":50,"max":150,"step":5},
+  "framerate":{"type":"dropdown","text":"帧率","value":1,"items":["24 帧","30 帧","60 帧"]},
+  "picture":{"type":"dropdown","text":"构图","value":0,"items":["横屏扩图","原图近景"]},
+  "surge":{"type":"checkbox","text":"蓄力爆发","value":true},
+  "burst":{"type":"slider","text":"爆发强度","value":100,"min":0,"max":130,"step":5},
+  "air":{"type":"checkbox","text":"爆发和图标消失时的气浪","value":true},
+  "iconfx":{"type":"checkbox","text":"图标环绕电流和消失动效","value":true},
+  "rings":{"type":"slider","text":"图标电流强度","value":85,"min":0,"max":135,"step":5},
+  "test":{"type":"button","text":"在原地放电并消失","value":"演示"}
+}
