@@ -2,7 +2,7 @@
 
 给 Windows 桌面的《鬼灭之刃》同人动态壁纸。金色电弧沿袖口和发梢游走，蓝白雷纹从刀镡向岩壁传开。装上可选的图标助手，桌面图标也会随雷电一起亮起。
 
-**[下载壁纸 ZIP](https://github.com/bingyou1999/zenitsu-lively-wallpaper/releases/latest/download/Zenitsu-Lively.zip)**　·　[图标助手 ZIP](https://github.com/bingyou1999/zenitsu-lively-wallpaper/releases/latest/download/Zenitsu-Icons.zip)　·　[安装与卸载说明](docs/INSTALL.md)　·　[全部下载](https://github.com/bingyou1999/zenitsu-lively-wallpaper/releases/latest)
+**[下载壁纸 ZIP](https://github.com/bingyou1999/zenitsu-lively-wallpaper/releases/latest/download/Zenitsu-Lively.zip)**　·　[图标助手 ZIP](https://github.com/bingyou1999/zenitsu-lively-wallpaper/releases/latest/download/Zenitsu-Icons.zip)　·　[安装与卸载说明](docs/INSTALL.md)　·　[参考原图](#参考原图)　·　[全部下载](https://github.com/bingyou1999/zenitsu-lively-wallpaper/releases/latest)
 
 ![金色雷电从肩膀跃向岩壁，左侧三个示例图标随蓝白雷纹亮起，文件图标在原地消散](docs/preview.webp)
 
@@ -17,6 +17,15 @@
 GitHub 的 `Code → Download ZIP` 下载的是源码。安装请用上面的专用壁纸包。图标助手需要 Lively 的 WebView2 网页播放器，切走壁纸时自动待机。
 
 **想先试试？** 下载 [Zenitsu-Preview.html](https://github.com/bingyou1999/zenitsu-lively-wallpaper/releases/latest/download/Zenitsu-Preview.html)，用 Edge 或 Chrome 打开。按 `B` 预览爆发，按 `V` 切换构图，按空格或点击模拟图标预览消散。网页预览不会读取桌面。
+
+## 参考原图
+
+| 竖版参考原图 | 横屏扩图 |
+| :---: | :---: |
+| [<img src="web/source.jpg" width="160" alt="我妻善逸俯身握刀，蓝白雷电贯穿竖幅画面">](https://raw.githubusercontent.com/bingyou1999/zenitsu-lively-wallpaper/main/web/source.jpg) | [<img src="web/zenitsu.png" width="520" alt="为电脑桌面向两侧扩展的横屏构图">](https://raw.githubusercontent.com/bingyou1999/zenitsu-lively-wallpaper/main/web/zenitsu.png) |
+| [JPG · 1280 × 2773](https://raw.githubusercontent.com/bingyou1999/zenitsu-lively-wallpaper/main/web/source.jpg) | [PNG · 1536 × 1024](https://raw.githubusercontent.com/bingyou1999/zenitsu-lively-wallpaper/main/web/zenitsu.png) |
+
+点击图片可查看并保存原尺寸文件。在 Lively 的「自定义壁纸」中选择「原图近景」，就能看到基于竖版原图的动态效果。
 
 ## 日常使用
 
