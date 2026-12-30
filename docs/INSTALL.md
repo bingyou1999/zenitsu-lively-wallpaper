@@ -1,4 +1,4 @@
-# 霹雳一闪 · 安装、设置与卸载
+# 火雷神 · 安装、设置与卸载
 
 适用于 Windows 10/11 x64。壁纸使用 WebGL 2，图标助手使用 Windows 自带的 .NET Framework 4.x。建议先用 Lively 桌面安装版和默认的 WebView2 网页播放器。画面有短促闪光，对闪光敏感时可先关闭「蓄力爆发」。
 
@@ -7,7 +7,7 @@
 1. 安装并打开 [Lively Wallpaper](https://www.rocksdanister.com/lively/)。
 2. 打开 [本项目下载页](https://github.com/bingyou1999/zenitsu-lively-wallpaper/releases/latest)，展开 **Assets**，下载 **Zenitsu-Lively.zip**。保留 ZIP 格式。GitHub 自动生成的 `Source code (zip)` 是开发源码，无法直接导入。
 3. 把 **Zenitsu-Lively.zip** 拖进 Lively 主窗口，或点「添加壁纸」选择这个文件。[官方 ZIP 导入说明](https://github.com/lively-community/lively/wiki/Lively-Wallpaper-File)
-4. 在壁纸库选择「霹雳一闪 · 原画版」，应用到主显示器。等约 9 秒，可以看到金色电流、蓝白雷纹增强与回落的完整循环。
+4. 在壁纸库选择「火雷神 · 原画版」，应用到主显示器。等约 9 秒，可以看到金色电流、蓝白雷纹增强与回落的完整循环。
 
 只需要动态壁纸，到这里就装好了。壁纸包内不含可执行程序。
 

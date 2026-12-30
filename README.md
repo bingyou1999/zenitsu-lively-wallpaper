@@ -1,4 +1,4 @@
-# 霹雳一闪 · 我妻善逸动态壁纸
+# 火雷神 · 我妻善逸动态壁纸
 
 给 Windows 桌面的《鬼灭之刃》同人动态壁纸。金色电弧沿袖口和发梢游走，蓝白雷纹从刀镡向岩壁传开。装上可选的图标助手，桌面图标也会随雷电一起亮起。
 
@@ -11,7 +11,7 @@
 ## 快速安装
 
 1. 在 Windows 10/11 x64 上安装并启动 [Lively Wallpaper](https://www.rocksdanister.com/lively/)。
-2. 下载 **[Zenitsu-Lively.zip](https://github.com/bingyou1999/zenitsu-lively-wallpaper/releases/latest/download/Zenitsu-Lively.zip)**，**不用解压**，直接拖进 Lively 主窗口。在壁纸库中将「霹雳一闪 · 原画版」应用到主显示器。
+2. 下载 **[Zenitsu-Lively.zip](https://github.com/bingyou1999/zenitsu-lively-wallpaper/releases/latest/download/Zenitsu-Lively.zip)**，**不用解压**，直接拖进 Lively 主窗口。在壁纸库中将「火雷神 · 原画版」应用到主显示器。
 3. **可选**　下载 **[Zenitsu-Icons.zip](https://github.com/bingyou1999/zenitsu-lively-wallpaper/releases/latest/download/Zenitsu-Icons.zip)**，**先解压**到固定文件夹，再运行 `ZenitsuIcons.exe`。双击托盘闪电，即可预览图标消散，无需删除文件。
 
 GitHub 的 `Code → Download ZIP` 下载的是源码。安装请用上面的专用壁纸包。图标助手需要 Lively 的 WebView2 网页播放器，切走壁纸时自动待机。
